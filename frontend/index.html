@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Recommendation Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Real-Time E-Commerce Recommendation Engine</h1>
+</header>
+
+<div class="container">
+
+    <div class="panel">
+        <h2>User Recommendation</h2>
+
+        <input id="userId" placeholder="Enter User ID (example: 101)">
+        <button onclick="fetchRecommendations()">Get Recommendations</button>
+
+        <div id="recommendations"></div>
+    </div>
+
+    <div class="panel">
+        <h2>Live Event Stream</h2>
+        <button onclick="loadEvents()">Show Latest Events</button>
+        <div id="events"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
